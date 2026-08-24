@@ -17,7 +17,7 @@ def welcome():
 
 @app.route('/status')
 def status():
-    return {'servico': 'OpsTrackAPI','status': 'online'}
+    return {'servico': 'OpsTrackAPI','status': 'funcionando'}
 
 # Rota Raiz.
 
